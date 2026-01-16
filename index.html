@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thashmila Henadheera | UI/UX Designer</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(15, 23, 42, 0.95);
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      margin-left: 25px;
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 100px 10%;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(135deg, #020617, #0f172a);
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      font-weight: 700;
+    }
+
+    .hero p {
+      margin-top: 15px;
+      font-size: 18px;
+      color: #94a3b8;
+    }
+
+    .hero .buttons {
+      margin-top: 30px;
+    }
+
+    .btn {
+      padding: 12px 28px;
+      border-radius: 30px;
+      border: none;
+      margin: 10px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn-primary {
+      background-color: #38bdf8;
+      color: #020617;
+    }
+
+    .btn-primary:hover {
+      background-color: #0ea5e9;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #e5e7eb;
+      border: 1px solid #38bdf8;
+    }
+
+    .btn-outline:hover {
+      background-color: #38bdf8;
+      color: #020617;
+    }
+
+    /* Section Titles */
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h3 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: #94a3b8;
+      font-size: 15px;
+    }
+
+    /* About */
+    .about {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      color: #cbd5f5;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: #020617;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .skill-card h4 {
+      margin-bottom: 15px;
+      color: #38bdf8;
+    }
+
+    .skill-card ul {
+      list-style: none;
+    }
+
+    .skill-card li {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      background: #020617;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .project-card h4 {
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      font-size: 14px;
+      color: #cbd5f5;
+    }
+
+    /* Experience */
+    .experience {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .experience h4 {
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    .experience ul {
+      margin-left: 20px;
+    }
+
+    .experience li {
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    /* Contact */
+    .contact {
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .contact input,
+    .contact textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: none;
+      background: #020617;
+      color: #e5e7eb;
+    }
+
+    .contact button {
+      width: 100%;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #94a3b8;
+      font-size: 13px;
+    }
+
+    @media(max-width: 768px) {
+      .hero h2 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Thashmila</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <h2>Thashmila Henadheera</h2>
+    <p>UI/UX Designer | User-Centered Web & Application Design</p>
+    <div class="buttons">
+      <a href="#projects"><button class="btn btn-primary">View Projects</button></a>
+      <a href="#"><button class="btn btn-outline">Download CV</button></a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-title">
+    <h3>About Me</h3>
+    <p>Designing meaningful digital experiences</p>
+  </div>
+  <div class="about">
+    <p>
+      I am a detail-oriented UI/UX Designer with hands-on internship experience in web and digital product design.
+      I specialize in wireframing, prototyping, usability evaluation, and accessibility-focused design.
+      I enjoy working closely with developers to turn ideas into intuitive user experiences.
+    </p>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-title">
+    <h3>Skills</h3>
+    <p>Tools and technologies I work with</p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-card">
+      <h4>UI/UX Design</h4>
+      <ul>
+        <li>Figma</li>
+        <li>Wireframing</li>
+        <li>Prototyping</li>
+        <li>Usability Evaluation</li>
+      </ul>
+    </div>
+
+    <div class="skill-card">
+      <h4>Testing & QA</h4>
+      <ul>
+        <li>Manual Testing</li>
+        <li>Selenium</li>
+        <li>Postman</li>
+        <li>Jira</li>
+      </ul>
+    </div>
+
+    <div class="skill-card">
+      <h4>Development</h4>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>PHP (Basic)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-title">
+    <h3>Projects</h3>
+    <p>Selected academic and internship work</p>
+  </div>
+
+  <div class="projects-grid">
+    <div class="project-card">
+      <h4>Research Connect Platform</h4>
+      <p>UI/UX design for a research collaboration platform with clean layouts and user flows.</p>
+    </div>
+
+    <div class="project-card">
+      <h4>Usability Audit – SL Police</h4>
+      <p>Heuristic evaluation and UX improvement suggestions for a government website.</p>
+    </div>
+
+    <div class="project-card">
+      <h4>Gym Management System</h4>
+      <p>Responsive web system using HTML, CSS, and PHP with form validation.</p>
+    </div>
+
+    <div class="project-card">
+      <h4>E-Commerce Application</h4>
+      <p>UI validation and Selenium testing for payment and checkout modules.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-title">
+    <h3>Contact Me</h3>
+    <p>Let’s work together</p>
+  </div>
+
+  <div class="contact">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button class="btn btn-primary" onclick="sendMessage()">Send Message</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Thashmila Henadheera. All rights reserved.</p>
+</footer>
+
+<script>
+  function sendMessage() {
+    alert('Thank you for your message! I will get back to you soon.');
+  }
+</script>
+
+</body>
+</html>
